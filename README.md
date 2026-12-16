@@ -28,3 +28,16 @@ To turn this into a real project: add a description, a license, and the first co
 ## 🔗 Links
 
 - [Nyx-Playground on GitHub](<https://github.com/Who-Visions/Nyx-Playground>)
+
+<!-- nougen:fleet-role:begin (generated from NouGenRelay fleet/manifest.json; edit the manifest, not this block) -->
+## Fleet role
+
+| | |
+|---|---|
+| Role | Nyx-Playground (Unknown) |
+| Kind | genesis_core |
+| Status | canonical |
+| Canonical for | nyx-playground |
+| Visibility | public |
+
+<!-- nougen:fleet-role:end -->
